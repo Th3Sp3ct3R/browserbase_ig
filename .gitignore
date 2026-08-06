@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+accounts.json
+data/
+*.log
+# Stagehand local action cache (rebuild with login/session; clear if IG DOM changes)
+cache/
+# Agent harness local config (may contain live API keys) — version hooks only
+.agents/*
+!.agents/hooks/
+!.agents/hooks/**
+# Local org notes (credentials) — not encrypted in secrets/
+patronum.org
+*.org
+# age private key never committed
+secrets/AGE_SECRET_KEY
+secrets/*.stderr
